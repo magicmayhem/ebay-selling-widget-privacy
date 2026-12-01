@@ -29,76 +29,108 @@
 <body>
 <main>
   <h1>Gavel privacy policy</h1>
-  <p class="updated">Last updated 2 November 2026</p>
+  <p class="updated">Last updated 1 December 2026</p>
 
   <h2>Overview</h2>
-  <p>Gavel keeps your eBay data on your iPhone. It is an iPhone app and home-screen widget, made and run by Ian Moreton, that shows the items you're selling and watching on eBay, with their prices, bids and time left. Gavel is not made by or affiliated with eBay.</p>
-  <p>This policy explains what the app and its widget access, where that information is kept, and how to remove it. It covers only this app, not eBay itself; eBay's own handling of your data is set out in <a href="https://www.ebay.co.uk/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260">eBay's User Privacy Notice</a>.</p>
+  <p>Gavel is an iPhone app and home-screen widget, made and run by Ian Moreton, that shows the items you're selling and watching on eBay, Etsy and Reverb. Gavel is not made by or affiliated with any of them.</p>
+  <ul>
+    <li>Your listings, sales, watch list and marketplace sign-ins are kept on your iPhone, not on Gavel's server.</li>
+    <li>From version 1.1 you sign in to Gavel with Apple or Google. Gavel's server keeps the name and email address they give, together with your favourites and settings, so these can sync between your devices.</li>
+    <li>There is no advertising or tracking, and your information is never sold.</li>
+  </ul>
+  <p>Version 1.0 has no Gavel account and connects only to eBay, so the parts of this policy about accounts, syncing, Etsy and Reverb don't apply to it.</p>
+  <p>This policy covers Gavel only. The marketplaces, Apple and Google handle your information under their own policies, such as <a href="https://www.ebay.co.uk/help/policies/member-behaviour-policies/user-privacy-notice-privacy-policy?id=4260">eBay's User Privacy Notice</a> and <a href="https://www.etsy.com/legal/privacy/">Etsy's privacy policy</a>.</p>
 
-  <h2>Information the app accesses</h2>
-  <p>The app never receives your eBay password. You sign in on eBay's own sign-in page, and eBay gives the app a token that lets it read your listings.</p>
+  <h2>Your Gavel account</h2>
+  <p>Gavel never receives your Apple or Google password. This is kept on Gavel's server:</p>
   <div class="table-wrap">
   <table>
     <thead><tr><th>What</th><th>Details</th><th>Why</th></tr></thead>
     <tbody>
-      <tr><td>eBay sign-in tokens</td><td>An access token (valid about 2 hours) and a refresh token (valid about 18 months), issued by eBay when you agree to give access</td><td>To ask eBay for your listings without signing in each time</td></tr>
-      <tr><td>Your active listings</td><td>Item number, title, current price and currency, bid count, watcher count, view count, listing type, quantity left, end time, listing link and gallery image link</td><td>To show them in the app and widget</td></tr>
-      <tr><td>Your recent sales</td><td>For items sold in the last 3 days: item number, title, sale price and currency, sale date, listing link and gallery image link</td><td>To show recent sales alongside your listings</td></tr>
-      <tr><td>Your watch list</td><td>The same listing details as above for items you're watching on eBay</td><td>To show them in the app and widget</td></tr>
-      <tr><td>Listing photos</td><td>Small thumbnails downloaded from eBay's image servers</td><td>To show next to each listing in the widget</td></tr>
-      <tr><td>Bids you've seen</td><td>The bid count for each listing when you last looked</td><td>To mark new bids with a +N badge</td></tr>
-      <tr><td>App settings</td><td>Your chosen eBay site, what the widget shows, light or dark appearance, and whether Pro is unlocked</td><td>To call the right eBay service and display the app the way you chose</td></tr>
+      <tr><td>Name</td><td>The name Apple or Google gives when you sign in. With Apple you can change or clear it first</td><td>To recognise your account and help if you ask for support</td></tr>
+      <tr><td>Email address</td><td>The verified address Apple or Google gives. If you choose Hide My Email with Apple, this is Apple's private relay address instead of your own</td><td>To recognise your account and help if you ask for support</td></tr>
+      <tr><td>Account identifier</td><td>A code made from the identifier Apple or Google uses for you, which one of them you used, and when the account was created and last changed</td><td>To find your account when you sign in</td></tr>
+      <tr><td>Sign-in sessions</td><td>A scrambled (hashed) copy of each device's sign-in, with its start and expiry dates</td><td>To keep you signed in, for up to a year</td></tr>
+      <tr><td>Apple sign-in token</td><td>Only if you sign in with Apple: a token issued by Apple</td><td>To cancel Gavel's access with Apple when you delete your account</td></tr>
+      <tr><td>Favourites</td><td>The item numbers of listings you've starred</td><td>To sync them between your devices</td></tr>
+      <tr><td>Settings</td><td>The eBay site, light or dark appearance, what the widget shows, account tabs, and the order of your accounts. If you've changed the order, this includes your eBay usernames</td><td>To sync them between your devices</td></tr>
     </tbody>
   </table>
   </div>
-  <p>The app does not access your name, address, email, payment details, messages, purchase history or location. eBay's details of a sale can include the buyer's eBay user ID; the app ignores it and does not store it.</p>
+  <p>Google can also give other basic profile details, such as a link to your picture. Gavel doesn't keep them.</p>
 
-  <h2>How it's used and stored</h2>
-  <p>Your listings, sales and watch list stay on your iPhone. Information is used only to show them in the app and widget.</p>
+  <h2>Information about your marketplaces</h2>
+  <p>You sign in to eBay and Etsy on their own pages, so Gavel never receives those passwords. For Reverb you paste in an access token that you make on Reverb's site. This information is kept on your iPhone, apart from the favourites and account order described above:</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>What</th><th>Details</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr><td>Marketplace sign-ins</td><td>The tokens eBay and Etsy issue when you agree to give access (eBay's lasts about 18 months, Etsy's 90 days unless renewed) and your Reverb token</td><td>To fetch your listings without signing in each time</td></tr>
+      <tr><td>Account names</td><td>Your eBay username and your Etsy shop number</td><td>To tell your accounts apart and find your shop</td></tr>
+      <tr><td>Your active listings</td><td>Item number, title, price and currency, bids, watchers or favourites, views, quantity left, end time, listing link and photo link, where the marketplace gives them</td><td>To show them in the app and widget</td></tr>
+      <tr><td>Your recent sales</td><td>For eBay and Etsy items sold in the last 3 days: item or sale number, title, price and currency, sale date, listing link and photo link</td><td>To show recent sales with your listings</td></tr>
+      <tr><td>Your watch list</td><td>The same listing details for items you're watching on eBay</td><td>To show them in the app and widget</td></tr>
+      <tr><td>Listing photos</td><td>Thumbnails downloaded from the marketplaces' image servers</td><td>To show next to each listing</td></tr>
+      <tr><td>Bids you've seen</td><td>The bid count for each listing when you last looked</td><td>To mark new bids with a +N badge</td></tr>
+      <tr><td>Pro</td><td>Whether Pro is unlocked</td><td>To show the features you've bought</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>A marketplace's reply can contain more than Gavel needs. For example, eBay's account details can include your name, address and email, and details of a sale can include the buyer. Gavel ignores these and doesn't store them. It doesn't use your location, contacts or messages.</p>
+
+  <h2>Where it's kept</h2>
   <ul>
-    <li><strong>Sign-in tokens</strong> are kept in the iPhone Keychain, shared only between the app and its own widget.</li>
-    <li><strong>Listings, seen-bid counts and settings</strong> are kept in the app's private storage on your iPhone, shared only with its widget.</li>
-    <li><strong>Thumbnails</strong> are held in memory while the widget draws and are not saved.</li>
-    <li>The eBay sign-in page opens in a private browsing session that keeps no cookies after it closes.</li>
+    <li><strong>On your iPhone:</strong> sign-ins are in the Keychain. Listings, seen bids and settings are in the app's private storage. Both are shared only between Gavel and its widget. iOS may temporarily cache downloaded photos and other replies.</li>
+    <li><strong>On Gavel's server:</strong> your Gavel account is in a Google Firebase (Cloud Firestore) database stored in the European Union, reached through a service on Cloudflare Workers. Only the developer can see accounts, using a private admin app that shows your name, email address, settings, sign-in dates and how many favourites you have.</li>
+    <li><strong>Sign-in pages:</strong> eBay's opens in a private browsing session that keeps no cookies after it closes. Etsy's and Google's open in the system browser, so you may already be signed in there.</li>
   </ul>
-  <p>The app has no analytics, advertising, tracking or crash-reporting tools, and it does not use your information to build profiles.</p>
+  <p>The app has no analytics, advertising, tracking or crash-reporting tools, and doesn't use your information to build profiles. Your email address isn't used for marketing.</p>
 
   <h2>Sharing</h2>
-  <p>Your information is not sold, rented or shared with anyone. The app makes these connections:</p>
+  <p>Your information is not sold or rented. These companies handle it so that Gavel can work:</p>
   <ul>
-    <li>eBay's sign-in page, to sign you in</li>
-    <li>The Gavel token service, to collect and renew your sign-in tokens (see below)</li>
-    <li>eBay's Trading API, to fetch your listings, recent sales and watch list</li>
-    <li>eBay's image servers, to download listing thumbnails</li>
-    <li>Apple's App Store, if you buy or restore Gavel Pro</li>
+    <li><strong>Google</strong> stores Gavel accounts (Firebase) and, if you choose it, signs you in. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</li>
+    <li><strong>Apple</strong> signs you in if you choose it, and handles purchases. See <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
+    <li><strong>Cloudflare</strong> runs the service between the app and the database. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</li>
+    <li><strong>eBay, Etsy and Reverb</strong> receive the requests for your listings and photos.</li>
   </ul>
+  <p>Google, Apple and Cloudflare are international companies and may process some information outside the UK and EU, with the legal safeguards described in their policies and terms.</p>
 
-  <h3>The token service</h3>
-  <p>To keep the app's eBay keys secret, the step that turns your eBay sign-in into tokens, and later renews them, goes through a small service run by the developer on Cloudflare Workers. It passes your request to eBay and passes eBay's reply straight back to your iPhone. It does not store or log your tokens, and it never sees your listings, sales or watch list, which the app fetches directly from eBay. As with any web service, Cloudflare handles your iPhone's IP address to deliver the request and may keep it briefly for security and abuse prevention; see <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</p>
+  <h3>The Gavel service</h3>
+  <p>To keep the app's keys secret, eBay sign-ins and renewals, and all Etsy requests, pass through the service on Cloudflare. It sends each request on and passes the reply straight back to your iPhone. It doesn't store or log your marketplace tokens, listings or sales. The app fetches eBay and Reverb listings directly from eBay and Reverb, and your Reverb token is never sent to the service.</p>
+  <p>As with any web service, Cloudflare handles your iPhone's IP address to deliver each request and limit misuse, and may keep it briefly for security.</p>
 
   <h3>In-app purchases</h3>
-  <p>Gavel Pro is bought through Apple's App Store. Apple handles the payment; the developer receives no payment details or personal information, only confirmation from Apple that Pro is unlocked on your Apple account. See <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+  <p>Gavel Pro is bought through Apple's App Store. Apple handles the payment. The developer receives no payment details, and your purchase isn't linked to your Gavel account.</p>
 
   <h2>Keeping and deleting your data</h2>
-  <p>You can remove everything at any time by tapping <strong>Sign Out of eBay</strong> in the app. That deletes the sign-in tokens, cached listings, sales, watch list and seen-bid counts from your iPhone straight away. Your Pro purchase is kept by Apple, and you can restore it at any time.</p>
   <ul>
-    <li><strong>Cached listings</strong> are replaced each time the app or widget refreshes, so only the latest copy is kept.</li>
-    <li><strong>Deleting the app</strong> removes its stored listings and settings. iOS can keep Keychain entries after an app is deleted, so sign out first if you want the tokens gone too.</li>
-    <li><strong>Revoking access on eBay:</strong> you can withdraw the app's access at any time in your eBay account settings, under third-party app access. The tokens then stop working.</li>
-    <li><strong>Closing your eBay account:</strong> the app keeps no copy of your eBay data anywhere except your own iPhone, and the token service keeps nothing, so there is nothing for the developer to delete. Signing out or deleting the app removes it from your phone.</li>
+    <li><strong>Delete Account</strong> (in Settings, under Gavel Account) deletes your account from Gavel's server, including your name, email address, favourites, settings and sign-in sessions, and signs you out of every marketplace on that iPhone. If you used Apple, it also asks Apple to cancel Gavel's access. Google may take further time to clear deleted data from its own systems.</li>
+    <li><strong>Sign Out of Gavel</strong> removes your marketplace sign-ins, cached listings, seen bids and favourites from that iPhone. Your account stays on the server, so favourites and settings come back when you sign in again.</li>
+    <li><strong>Signing out of one marketplace</strong> removes its sign-in and listings from that iPhone.</li>
+    <li><strong>How long it's kept:</strong> your Gavel account is kept until you delete it. Sign-ins stop working after a year, and expired records are cleared out from time to time. Cached listings are replaced at each refresh.</li>
+    <li><strong>Deleting the app</strong> removes its listings and settings from your iPhone, but not your Gavel account. iOS can keep Keychain entries after an app is deleted, so use Delete Account or Sign Out of Gavel first.</li>
+    <li><strong>Removing Gavel in your Apple or Google account settings</strong> doesn't delete your Gavel account. Use Delete Account, or email the address below.</li>
+    <li><strong>Withdrawing marketplace access:</strong> you can also remove Gavel in your eBay or Etsy account settings, or delete the token on Reverb.</li>
+    <li><strong>Version 1.0:</strong> tap <strong>Sign Out of eBay</strong> to remove your eBay sign-in, listings, sales, watch list and seen bids from your iPhone.</li>
   </ul>
+  <p>Your Pro purchase is kept by Apple, and you can restore it at any time.</p>
+
+  <h2>Your rights</h2>
+  <p>Ian Moreton is responsible for the information in your Gavel account (the "data controller"). It is used to provide the account and syncing you've signed up for (contract). Recognising accounts, giving support and keeping the service secure rely on legitimate interests.</p>
+  <p>Under UK and EU data protection law you can ask for a copy of your information, ask for it to be corrected or deleted, object to or restrict its use, or ask to have it moved elsewhere. Email the address below. You can also complain to the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner's Office</a> in the UK, or to your local data protection authority.</p>
 
   <h2>Security</h2>
-  <p>All connections, to eBay and to the token service, use encrypted HTTPS. Sign-in tokens are stored in the iPhone Keychain, which iOS encrypts and protects with your device passcode.</p>
+  <p>Connections use encrypted HTTPS. Sign-ins on your iPhone are in the Keychain, which iOS encrypts. The account database is locked, so the app can reach it only through Gavel's service, and the service keeps only hashed copies of Gavel sign-ins.</p>
 
   <h2>Children</h2>
-  <p>The app is not intended for anyone under 18, which matches the minimum age for an eBay account.</p>
+  <p>The app is not intended for anyone under 18.</p>
 
   <h2>Changes to this policy</h2>
-  <p>If this policy changes, the updated version will be posted at this address with a new "Last updated" date.</p>
+  <p>If this policy changes, the updated version will be posted at this address with a new "Last updated" date. It will be updated before another marketplace is added to the app.</p>
 
   <h2>Contact</h2>
-  <p>Questions about this policy or Gavel: Ian Moreton, contact email <a href="mailto:ian@sysalert.co.uk">ian@sysalert.co.uk</a>.</p>
+  <p>Questions about this policy or your information: Ian Moreton, <a href="mailto:ian@sysalert.co.uk">ian@sysalert.co.uk</a>.</p>
 </main>
 </body>
 </html>
