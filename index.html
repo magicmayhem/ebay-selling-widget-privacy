@@ -50,7 +50,8 @@
       <tr><td>Name</td><td>The name Apple or Google gives when you sign in. With Apple you can change or clear it first</td><td>To recognise your account and help if you ask for support</td></tr>
       <tr><td>Email address</td><td>The verified address Apple or Google gives. If you choose Hide My Email with Apple, this is Apple's private relay address instead of your own</td><td>To recognise your account and help if you ask for support</td></tr>
       <tr><td>Account identifier</td><td>A code made from the identifier Apple or Google uses for you, which one of them you used, and when the account was created and last changed</td><td>To find your account when you sign in</td></tr>
-      <tr><td>Sign-in sessions</td><td>A scrambled (hashed) copy of each device's sign-in, with its start and expiry dates</td><td>To keep you signed in, for up to a year</td></tr>
+      <tr><td>Sign-in sessions</td><td>A scrambled (hashed) copy of each device's sign-in, with its start and expiry dates and the Gavel version the device is using</td><td>To keep you signed in, for up to a year, and to help with support</td></tr>
+      <tr><td>Connected eBay accounts</td><td>Scrambled (hashed) codes made from your eBay username and eBay's identifier for you</td><td>To find and remove your eBay information if eBay tells Gavel you've closed your eBay account</td></tr>
       <tr><td>Apple sign-in token</td><td>Only if you sign in with Apple: a token issued by Apple</td><td>To cancel Gavel's access with Apple when you delete your account</td></tr>
       <tr><td>Favourites</td><td>The item numbers of listings you've starred</td><td>To sync them between your devices</td></tr>
       <tr><td>Settings</td><td>The eBay site, light or dark appearance, what the widget shows, account tabs, and the order of your accounts. If you've changed the order, this includes your eBay usernames</td><td>To sync them between your devices</td></tr>
@@ -81,7 +82,7 @@
   <h2>Where it's kept</h2>
   <ul>
     <li><strong>On your iPhone:</strong> sign-ins are in the Keychain. Listings, seen bids and settings are in the app's private storage. Both are shared only between Gavel and its widget. iOS may temporarily cache downloaded photos and other replies.</li>
-    <li><strong>On Gavel's server:</strong> your Gavel account is in a Google Firebase (Cloud Firestore) database stored in the European Union, reached through a service on Cloudflare Workers. Only the developer can see accounts, using a private admin app that shows your name, email address, settings, sign-in dates and how many favourites you have.</li>
+    <li><strong>On Gavel's server:</strong> your Gavel account is in a Google Firebase (Cloud Firestore) database stored in the European Union, reached through a service on Cloudflare Workers. Only the developer can see accounts, using a private admin app that shows your name, email address, settings, sign-in dates, Gavel version and how many favourites you have.</li>
     <li><strong>Sign-in pages:</strong> eBay's opens in a private browsing session that keeps no cookies after it closes. Etsy's and Google's open in the system browser, so you may already be signed in there.</li>
   </ul>
   <p>The app has no analytics, advertising, tracking or crash-reporting tools, and doesn't use your information to build profiles. Your email address isn't used for marketing.</p>
@@ -111,6 +112,7 @@
     <li><strong>How long it's kept:</strong> your Gavel account is kept until you delete it. Sign-ins stop working after a year, and expired records are cleared out from time to time. Cached listings are replaced at each refresh.</li>
     <li><strong>Deleting the app</strong> removes its listings and settings from your iPhone, but not your Gavel account. iOS can keep Keychain entries after an app is deleted, so use Delete Account or Sign Out of Gavel first.</li>
     <li><strong>Removing Gavel in your Apple or Google account settings</strong> doesn't delete your Gavel account. Use Delete Account, or email the address below.</li>
+    <li><strong>Closing your eBay account:</strong> when eBay tells Gavel, its server removes your eBay favourites, the eBay accounts in your account order and the codes for that eBay account. If you connected more than one eBay account, all your eBay favourites are removed. The next time Gavel syncs, it signs your iPhone out of the closed account.</li>
     <li><strong>Withdrawing marketplace access:</strong> you can also remove Gavel in your eBay or Etsy account settings, or delete the token on Reverb.</li>
     <li><strong>Version 1.0:</strong> tap <strong>Sign Out of eBay</strong> to remove your eBay sign-in, listings, sales, watch list and seen bids from your iPhone.</li>
   </ul>
